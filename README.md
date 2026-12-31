@@ -9,6 +9,7 @@ Cada norma é um arquivo Markdown, com um cabeçalho YAML que traz título, tipo
 | Pasta | Conteúdo |
 |---|---|
 | `estaduais/<tipo>/<ano>/` | Constituição, leis, decretos e outros atos do estado |
+| [`estaduais/decretos/sem-ano/<faixa>/`](estaduais/decretos/sem-ano/README.md) | Decretos sem ano, por faixa de número |
 | `municipais/<municipio>/<tipo>/<ano>/` | Leis orgânicas, leis, decretos e outros atos dos municípios |
 
 O arquivo `_falhas.jsonl`, quando existe, lista o que não pôde ser obtido, com o motivo.
